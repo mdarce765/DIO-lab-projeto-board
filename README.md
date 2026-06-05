@@ -1,0 +1,2 @@
+# Descrição
+Este projeto foi replicado do curso da DIO com algumas leves alterações no menu, o projeto original está neste [repositório](https://github.com/digitalinnovationone/board). Este repositório tem o intuito de ser não apenas um projeto de Board de tarefas, mas também um exercício de banco de dados envolvendo diversas linguagens.
